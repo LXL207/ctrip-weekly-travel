@@ -1,0 +1,4 @@
+interface:
+  display_name: "携程一周旅行攻略"
+  short_description: "联网筛选未来七天旅行机会，生成可执行攻略与五至十张独立图片提示词"
+  default_prompt: "使用 $ctrip-weekly-travel 搜索未来七天值得安排的旅行选题，国内优先、境外兼顾，直接交付一篇可执行攻略。"
